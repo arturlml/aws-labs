@@ -1,0 +1,13 @@
+id,card_name,amount,category,date
+1,Nubank,150.00,food,2025-01-05
+2,Inter,89.90,transport,2025-01-07
+3,Nubank,320.00,shopping,2025-01-10
+4,XP,45.00,food,2025-01-12
+5,Inter,1200.00,bills,2025-01-15
+6,Nubank,38.50,food,2025-01-18
+7,XP,780.00,health,2025-01-20
+8,Inter,95.00,transport,2025-01-22
+9,Nubank,220.00,entertainment,2025-01-25
+10,XP,67.00,food,2025-01-28
+11,Inter,430.00,shopping,2025-01-29
+12,Nubank,55.00,food,2025-01-30
